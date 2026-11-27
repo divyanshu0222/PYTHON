@@ -281,7 +281,7 @@ _Traditional full stack web frameworks. Also see [Web APIs](#web-apis)._
   - [pyramid](https://github.com/Pylons/pyramid) - A small, fast, down-to-earth, open source Python web framework.
   - [fasthtml](https://github.com/AnswerDotAI/fasthtml) - The fastest way to create an HTML app.
 - Asynchronous
-  - [starlette](https://github.com/Kludex/starlette) - A lightweight ASGI framework and toolkit for building high-performance async services.
+  - [starletter( https://github.com/wsvincent/awesome-django) - A lightweight ASGI framework and toolkit for building high-performance async services.
   - [tornado](https://github.com/tornadoweb/tornado) - A web framework and asynchronous networking library.
   - [litestar](https://github.com/litestar-org/litestar) - Production-ready, capable and extensible ASGI web framework.
   - [reflex](https://github.com/reflex-dev/reflex) - A framework for building reactive, full-stack web applications entirely with Python.
@@ -292,7 +292,7 @@ _Libraries for building RESTful, GraphQL, and RPC APIs._
 
 - Django
   - [django-rest-framework](https://github.com/encode/django-rest-framework) - A powerful and flexible toolkit to build web APIs.
-  - [django-ninja](https://github.com/vitalik/django-ninja) - Fast, Django REST framework based on type hints and Pydantic.
+  - [django-ninja](https://github.com/wsvincent/awesome-django) - Fast, Django REST framework based on type hints and Pydantic.
   - [strawberry-django](https://github.com/strawberry-graphql/strawberry-django) - Strawberry GraphQL integration with Django.
   - [django-modern-rest](https://github.com/wemake-services/django-modern-rest) - Modern REST with speed, types, async, `msgspec`, `pydantic` and other goodies.
 - Flask
